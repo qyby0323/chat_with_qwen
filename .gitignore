@@ -1,0 +1,23 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 环境变量与密钥（切勿提交） ----------
+.env
+.env.*
+*.key
+*.pem
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+
+# ---------- 系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
